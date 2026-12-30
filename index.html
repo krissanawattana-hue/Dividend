@@ -10,7 +10,8 @@
   <meta name="apple-mobile-web-app-title" content="Dividend S21U" />
   <!-- PWA Manifest & Icon (Inline for single-file portability) -->
   <link id="pwaManifest" rel="manifest" />
-  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2310b981'/%3E%3Cstop offset='100%25' stop-color='%230d9488'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='112' fill='url(%23g)'/%3E%3Cpath d='M256 112v288M324 176h-92a48 48 0 0 0 0 96h64a48 48 0 0 1 0 96h-104' fill='none' stroke='%23ffffff' stroke-width='36' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23064e3b'/%3E%3Cstop offset='60%25' stop-color='%23022c22'/%3E%3Cstop offset='100%25' stop-color='%23051e18'/%3E%3C/linearGradient%3E%3ClinearGradient id='gold' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23fef08a'/%3E%3Cstop offset='50%25' stop-color='%23eab308'/%3E%3Cstop offset='100%25' stop-color='%23a16207'/%3E%3C/linearGradient%3E%3ClinearGradient id='emerald' x1='0' y1='1' x2='1' y2='0'%3E%3Cstop offset='0%25' stop-color='%23059669'/%3E%3Cstop offset='100%25' stop-color='%2334d399'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='120' fill='url(%23bg)' stroke='%2310b981' stroke-width='16'/%3E%3Cpath d='M96 384 L184 296 L248 344 L368 208' fill='none' stroke='url(%23emerald)' stroke-width='26' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M328 200 L388 188 L376 248 Z' fill='%2334d399'/%3E%3Ctext x='256' y='215' text-anchor='middle' font-family='Arial, sans-serif' font-weight='900' font-size='170' fill='url(%23gold)'%3E%E0%B8%BF%3C/text%3E%3Ccircle cx='144' cy='216' r='22' fill='url(%23gold)'/%3E%3Ccircle cx='356' cy='348' r='26' fill='url(%23gold)'/%3E%3Cpath d='M404 120 l6 14 14 6-14 6-6 14-6-14-14-6 14-6z' fill='%23fef08a'/%3E%3Cpath d='M120 308 l4 10 10 4-10 4-4 10-4-10-10-4 10-4z' fill='%23fef08a'/%3E%3C/svg%3E" />
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23064e3b'/%3E%3Cstop offset='60%25' stop-color='%23022c22'/%3E%3Cstop offset='100%25' stop-color='%23051e18'/%3E%3C/linearGradient%3E%3ClinearGradient id='gold' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23fef08a'/%3E%3Cstop offset='50%25' stop-color='%23eab308'/%3E%3Cstop offset='100%25' stop-color='%23a16207'/%3E%3C/linearGradient%3E%3ClinearGradient id='emerald' x1='0' y1='1' x2='1' y2='0'%3E%3Cstop offset='0%25' stop-color='%23059669'/%3E%3Cstop offset='100%25' stop-color='%2334d399'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='120' fill='url(%23bg)' stroke='%2310b981' stroke-width='16'/%3E%3Cpath d='M96 384 L184 296 L248 344 L368 208' fill='none' stroke='url(%23emerald)' stroke-width='26' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M328 200 L388 188 L376 248 Z' fill='%2334d399'/%3E%3Ctext x='256' y='215' text-anchor='middle' font-family='Arial, sans-serif' font-weight='900' font-size='170' fill='url(%23gold)'%3E%E0%B8%BF%3C/text%3E%3Ccircle cx='144' cy='216' r='22' fill='url(%23gold)'/%3E%3Ccircle cx='356' cy='348' r='26' fill='url(%23gold)'/%3E%3Cpath d='M404 120 l6 14 14 6-14 6-6 14-6-14-14-6 14-6z' fill='%23fef08a'/%3E%3Cpath d='M120 308 l4 10 10 4-10 4-4 10-4-10-10-4 10-4z' fill='%23fef08a'/%3E%3C/svg%3E" />
   <title>Dividend Monitor S21 Ultra</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -67,9 +68,24 @@
     <!-- Compact Top App Bar (One UI style) -->
     <header class="sticky top-0 z-30 bg-slate-50/85 dark:bg-slate-950/85 backdrop-blur-xl px-4 pt-4 pb-3 border-b border-slate-200/70 dark:border-slate-800/80 flex items-center justify-between">
       <div class="flex items-center gap-2.5">
-        <div class="w-9 h-9 rounded-2xl bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center text-white shadow-md shadow-emerald-500/20">
-          <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+        <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-emerald-900 via-emerald-950 to-slate-950 border-2 border-emerald-500/80 flex items-center justify-center text-white shadow-md shadow-emerald-600/25 overflow-hidden relative">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" class="w-full h-full">
+            <defs>
+              <linearGradient id="hdrGold" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#fef08a" />
+                <stop offset="50%" stop-color="#eab308" />
+                <stop offset="100%" stop-color="#a16207" />
+              </linearGradient>
+              <linearGradient id="hdrGreen" x1="0" y1="1" x2="1" y2="0">
+                <stop offset="0%" stop-color="#059669" />
+                <stop offset="100%" stop-color="#34d399" />
+              </linearGradient>
+            </defs>
+            <path d="M16 78 L36 58 L50 68 L74 42" fill="none" stroke="url(#hdrGreen)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M66 40 L79 37 L76 50 Z" fill="#34d399" />
+            <text x="50" y="47" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="38" fill="url(#hdrGold)">฿</text>
+            <circle cx="28" cy="44" r="5" fill="url(#hdrGold)" />
+            <circle cx="70" cy="70" r="6" fill="url(#hdrGold)" />
           </svg>
         </div>
         <div>
@@ -253,7 +269,7 @@
             </div>
             <input type="range" id="calcYears" min="1" max="35" value="15" class="w-full accent-brand-600" />
           </div>
-          <label class="flex items-center justify-between p-3 rounded-2xl bg-emerald-50/80 dark:bg-emerald-500/10 border border-emerald-200/70 dark:border-emerald-500/20">
+          <label class="flex items-center justify-between p-3 rounded-2xl bg-emerald-50/80 dark:bg-emerald-500/10 border border-emerald-200/70 dark:border-emerald-500/20 cursor-pointer">
             <div>
               <div class="text-xs font-bold text-emerald-800 dark:text-emerald-300">เปิดใช้ DRIP (ทบต้นปันผล)</div>
               <div class="text-[11px] text-emerald-600 dark:text-emerald-400">นำเงินปันผลกลับไปลงทุนต่อ</div>
@@ -315,7 +331,7 @@
         </div>
         <div class="px-5 py-3 flex items-center justify-between border-b border-slate-100 dark:border-slate-800">
           <h3 id="modalTitle" class="text-base font-bold text-slate-900 dark:text-white">เพิ่มหุ้นปันผลใหม่</h3>
-          <button id="closeModalBtn" class="p-2 rounded-xl text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800">✕</button>
+          <button id="closeModalBtn" type="button" class="p-2 rounded-xl text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800">✕</button>
         </div>
         <form id="stockForm" class="p-5 space-y-3.5 overflow-y-auto">
           <input type="hidden" id="editIndex" value="-1" />
@@ -377,6 +393,21 @@
       </div>
     </div>
 
+    <!-- Custom Delete Confirmation Modal (No alert/confirm) -->
+    <div id="deleteModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4">
+      <div class="w-full max-w-[340px] bg-white dark:bg-slate-900 rounded-3xl p-5 border border-slate-200 dark:border-slate-800 shadow-2xl space-y-4 fade-in">
+        <div class="text-center">
+          <div class="w-12 h-12 mx-auto rounded-2xl bg-rose-100 dark:bg-rose-500/20 text-rose-600 dark:text-rose-400 flex items-center justify-center text-xl mb-3">🗑️</div>
+          <h3 class="text-base font-bold text-slate-900 dark:text-white">ยืนยันการลบหุ้น</h3>
+          <p class="text-xs text-slate-500 dark:text-slate-400 mt-1" id="deleteModalMsg">ต้องการลบหุ้นนี้ออกจากพอร์ตใช่หรือไม่?</p>
+        </div>
+        <div class="grid grid-cols-2 gap-2.5">
+          <button type="button" id="cancelDeleteBtn" class="py-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 text-xs font-semibold active:scale-95 transition">ยกเลิก</button>
+          <button type="button" id="confirmDeleteBtn" class="py-2.5 rounded-xl bg-rose-600 text-white text-xs font-bold shadow-sm active:scale-95 transition">ลบข้อมูล</button>
+        </div>
+      </div>
+    </div>
+
     <!-- Toast -->
     <div id="toastContainer" class="fixed top-20 left-1/2 -translate-x-1/2 z-50 flex flex-col gap-2 pointer-events-none w-[90%] max-w-[380px]"></div>
   </div>
@@ -405,6 +436,8 @@
     let holdings = loadHoldings();
     let selectedSector = 'ทั้งหมด';
     let monthlyChartInstance = null, sectorChartInstance = null, calcChartInstance = null;
+    let pendingDeleteIndex = -1;
+    let deferredPrompt = null;
 
     function loadHoldings() {
       try {
@@ -473,6 +506,7 @@
       let totalCost = 0, totalValue = 0, totalAnnualDiv = 0, activeCount = 0;
       const monthlyTotals = Array(12).fill(0);
       const sectorMap = {};
+      let topStock = null;
 
       const enriched = holdings.map((h, idx) => {
         const isEnabled = h.enabled !== false;
@@ -490,380 +524,491 @@
           totalAnnualDiv += annualDiv;
           sectorMap[h.sector] = (sectorMap[h.sector] || 0) + marketValue;
 
-          const xdM = h.nextXD ? new Date(h.nextXD).getMonth() : 3;
-          const base = (isNaN(xdM) ? 3 : xdM + 1) % 12;
-          const freq = Number(h.freq) || 1;
+          if (!topStock || annualDiv > topStock.annualDiv) {
+            topStock = { ticker: h.ticker, annualDiv };
+          }
+
+          // Distribute dividends across months based on XD date & frequency
+          const freq = Math.max(1, parseInt(h.freq) || 1);
           const perPay = annualDiv / freq;
-          for (let i = 0; i < freq; i++) monthlyTotals[(base + i * (12 / freq)) % 12] += perPay;
+          let baseMonth = 3; // Default April
+          if (h.nextXD) {
+            const d = new Date(h.nextXD);
+            if (!isNaN(d.getTime())) baseMonth = d.getMonth();
+          }
+          const step = Math.floor(12 / freq);
+          for (let i = 0; i < freq; i++) {
+            monthlyTotals[(baseMonth + i * step) % 12] += perPay;
+          }
         }
-        return { ...h, enabled: isEnabled, idx, cost, marketValue, pl, plPercent, annualDiv, yield: yieldPct };
+
+        return { ...h, idx, isEnabled, cost, marketValue, pl, plPercent, annualDiv, yieldPct };
       });
 
-      const activeEnriched = enriched.filter(x => x.enabled);
       const totalPL = totalValue - totalCost;
       const totalPLPct = totalCost > 0 ? (totalPL / totalCost) * 100 : 0;
       const avgYield = totalValue > 0 ? (totalAnnualDiv / totalValue) * 100 : 0;
       const yoc = totalCost > 0 ? (totalAnnualDiv / totalCost) * 100 : 0;
-      return { enriched, activeEnriched, activeCount, totalCost, totalValue, totalPL, totalPLPct, totalAnnualDiv, avgYield, yoc, monthlyTotals, sectorMap };
+
+      return {
+        enriched, activeCount, totalCount: holdings.length,
+        totalCost, totalValue, totalPL, totalPLPct,
+        totalAnnualDiv, avgYield, yoc, monthlyTotals, sectorMap, topStock
+      };
     }
 
-    function renderAll() {
-      const m = computeMetrics();
-      document.getElementById('heroActiveBadge').textContent = `${m.activeCount}/${holdings.length} หุ้น`;
-      document.getElementById('activeCountBadge').textContent = `เปิดคำนวณ ${m.activeCount}/${holdings.length} ตัว`;
+    function renderDashboard(m) {
+      document.getElementById('heroActiveBadge').textContent = `${m.activeCount}/${m.totalCount} หุ้น`;
       document.getElementById('kpiTotalValue').textContent = fmtTHB(m.totalValue);
-      document.getElementById('kpiUnrealizedPL').innerHTML = `<span class="${m.totalPL >= 0 ? 'text-emerald-400' : 'text-rose-400'} font-semibold tabular-nums">${m.totalPL >= 0 ? '+' : ''}${fmtTHB(m.totalPL)} (${fmtPct(m.totalPLPct)})</span> <span class="text-slate-400">จากต้นทุน</span>`;
+
+      const plColor = m.totalPL >= 0 ? 'text-emerald-400' : 'text-rose-400';
+      document.getElementById('kpiUnrealizedPL').innerHTML = `
+        <span class="font-semibold ${plColor} tabular-nums">${m.totalPL >= 0 ? '+' : ''}${fmtTHB(m.totalPL)} (${fmtPct(m.totalPLPct)})</span>
+        <span class="text-slate-400">จากต้นทุน</span>
+      `;
+
       document.getElementById('kpiAnnualDiv').textContent = fmtTHB(m.totalAnnualDiv);
       document.getElementById('kpiMonthlyDiv').textContent = '฿' + fmtInt(m.totalAnnualDiv / 12);
       document.getElementById('kpiYield').textContent = m.avgYield.toFixed(2) + '%';
       document.getElementById('kpiYoC').textContent = m.yoc.toFixed(2) + '%';
-      document.getElementById('chartTotalYearDiv').textContent = 'รวม ฿' + fmtInt(m.totalAnnualDiv);
+      document.getElementById('chartTotalYearDiv').textContent = fmtTHB(m.totalAnnualDiv);
 
-      const sortedXD = m.activeEnriched.filter(x => x.nextXD).sort((a, b) => new Date(a.nextXD) - new Date(b.nextXD));
-      document.getElementById('kpiUpcomingXDCount').textContent = sortedXD.length + ' ตัว';
-      document.getElementById('kpiNextXDDetail').textContent = sortedXD.length ? `${sortedXD[0].ticker} (${formatThaiDate(sortedXD[0].nextXD)})` : '-';
+      const activeXD = m.enriched
+        .filter(x => x.isEnabled && x.nextXD)
+        .sort((a, b) => new Date(a.nextXD) - new Date(b.nextXD));
+      document.getElementById('kpiUpcomingXDCount').textContent = `${activeXD.length} ตัว`;
+      document.getElementById('kpiNextXDDetail').textContent = activeXD.length > 0
+        ? `${activeXD[0].ticker} • ${formatThaiDate(activeXD[0].nextXD)}`
+        : '-';
 
-      const top = [...m.activeEnriched].sort((a, b) => b.annualDiv - a.annualDiv)[0];
-      document.getElementById('kpiTopTicker').textContent = top ? top.ticker : '-';
-      document.getElementById('kpiTopAmount').textContent = top ? `${fmtTHB(top.annualDiv)}/ปี` : '฿0/ปี';
+      document.getElementById('kpiTopTicker').textContent = m.topStock ? m.topStock.ticker : '-';
+      document.getElementById('kpiTopAmount').textContent = m.topStock ? `฿${fmtInt(m.topStock.annualDiv)}/ปี` : '฿0/ปี';
+    }
 
-      renderSectorFilters();
-      renderHoldingsCards(m.enriched);
-      renderCharts(m);
-      renderCalendar(m.activeEnriched);
+    function renderCharts() {
+      const m = computeMetrics();
+      const isDark = document.documentElement.classList.contains('dark');
+      const textColor = isDark ? '#94a3b8' : '#64748b';
+      const gridColor = isDark ? 'rgba(148, 163, 184, 0.1)' : 'rgba(148, 163, 184, 0.2)';
+
+      // Monthly Bar Chart
+      const ctx1 = document.getElementById('monthlyDivChart');
+      if (ctx1) {
+        if (monthlyChartInstance) monthlyChartInstance.destroy();
+        monthlyChartInstance = new Chart(ctx1, {
+          type: 'bar',
+          data: {
+            labels: THAI_MONTHS,
+            datasets: [{
+              label: 'ปันผล (บาท)',
+              data: m.monthlyTotals.map(v => Math.round(v)),
+              backgroundColor: '#10b981',
+              borderRadius: 6,
+              maxBarThickness: 18
+            }]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+              legend: { display: false },
+              tooltip: {
+                callbacks: { label: (ctx) => fmtTHB(ctx.raw) }
+              }
+            },
+            scales: {
+              x: { grid: { display: false }, ticks: { color: textColor, font: { size: 10, family: 'Prompt' } } },
+              y: {
+                grid: { color: gridColor },
+                ticks: { color: textColor, font: { size: 10, family: 'Inter' }, callback: v => v >= 1000 ? (v/1000).toFixed(0)+'k' : v }
+              }
+            }
+          }
+        });
+      }
+
+      // Sector Doughnut Chart
+      const ctx2 = document.getElementById('sectorChart');
+      if (ctx2) {
+        if (sectorChartInstance) sectorChartInstance.destroy();
+        const labels = Object.keys(m.sectorMap);
+        const values = Object.values(m.sectorMap);
+        const colors = labels.map(l => SECTOR_COLORS[l] || '#64748b');
+
+        sectorChartInstance = new Chart(ctx2, {
+          type: 'doughnut',
+          data: {
+            labels: labels.length ? labels : ['ไม่มีข้อมูล'],
+            datasets: [{
+              data: values.length ? values : [1],
+              backgroundColor: colors.length ? colors : ['#cbd5e1'],
+              borderWidth: 0
+            }]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            cutout: '64%',
+            plugins: {
+              legend: {
+                position: 'right',
+                labels: { color: textColor, font: { size: 11, family: 'Prompt' }, boxWidth: 10, usePointStyle: true }
+              },
+              tooltip: {
+                callbacks: { label: (ctx) => values.length ? ` ${ctx.label}: ${fmtTHB(ctx.raw)}` : 'ไม่มีข้อมูล' }
+              }
+            }
+          }
+        });
+      }
     }
 
     function renderSectorFilters() {
+      const sectors = ['ทั้งหมด', ...new Set(holdings.map(h => h.sector))];
       const container = document.getElementById('sectorFilters');
-      const sectors = ['ทั้งหมด', ...new Set(holdings.map(h => h.sector).filter(Boolean))];
-      container.innerHTML = sectors.map(sec => `
-        <button data-sector="${sec}" class="flex-shrink-0 text-xs font-semibold px-3.5 py-1.5 rounded-full transition ${selectedSector === sec ? 'bg-brand-600 text-white shadow-sm' : 'bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-800'}">${sec}</button>
-      `).join('');
-      container.querySelectorAll('button').forEach(btn => btn.addEventListener('click', () => { selectedSector = btn.dataset.sector; renderAll(); }));
+      container.innerHTML = sectors.map(s => {
+        const active = s === selectedSector;
+        return `<button onclick="setSector('${s}')" class="px-3.5 py-1.5 rounded-full text-xs font-semibold whitespace-nowrap transition active:scale-95 ${
+          active
+            ? 'bg-brand-600 text-white shadow-sm'
+            : 'bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-800'
+        }">${s}</button>`;
+      }).join('');
     }
 
-    function renderHoldingsCards(enriched) {
-      const q = document.getElementById('searchInput').value.trim().toLowerCase();
-      const filtered = enriched.filter(h => (selectedSector === 'ทั้งหมด' || h.sector === selectedSector) && (!q || h.ticker.toLowerCase().includes(q) || (h.name || '').toLowerCase().includes(q)));
-      const list = document.getElementById('holdingsCardList');
-      const empty = document.getElementById('emptyHoldingsMsg');
+    window.setSector = function(s) {
+      selectedSector = s;
+      renderSectorFilters();
+      renderHoldings();
+    };
 
-      if (!filtered.length) { list.innerHTML = ''; empty.classList.remove('hidden'); return; }
-      empty.classList.add('hidden');
+    window.toggleEnabled = function(idx) {
+      holdings[idx].enabled = !holdings[idx].enabled;
+      saveHoldings();
+      refreshAll();
+    };
 
-      list.innerHTML = filtered.map(h => {
-        const isEnabled = h.enabled !== false;
-        const secColor = SECTOR_COLORS[h.sector] || '#64748b';
+    window.setAllEnabled = function(val) {
+      holdings.forEach(h => h.enabled = val);
+      saveHoldings();
+      refreshAll();
+      showToast(val ? 'เปิดคำนวณหุ้นทั้งหมดแล้ว' : 'ปิดคำนวณหุ้นทั้งหมดแล้ว', 'info');
+    };
+
+    function renderHoldings() {
+      const m = computeMetrics();
+      const q = (document.getElementById('searchInput').value || '').trim().toLowerCase();
+      document.getElementById('activeCountBadge').textContent = `เปิดคำนวณ ${m.activeCount}/${m.totalCount}`;
+
+      const filtered = m.enriched.filter(h => {
+        const matchSector = selectedSector === 'ทั้งหมด' || h.sector === selectedSector;
+        const matchQuery = !q || h.ticker.toLowerCase().includes(q) || (h.name || '').toLowerCase().includes(q);
+        return matchSector && matchQuery;
+      });
+
+      const listEl = document.getElementById('holdingsCardList');
+      const emptyEl = document.getElementById('emptyHoldingsMsg');
+
+      if (filtered.length === 0) {
+        listEl.innerHTML = '';
+        emptyEl.classList.remove('hidden');
+        return;
+      }
+      emptyEl.classList.add('hidden');
+
+      listEl.innerHTML = filtered.map(h => {
+        const plCls = h.pl >= 0 ? 'text-emerald-600 dark:text-emerald-400' : 'text-rose-600 dark:text-rose-400';
+        const opacityCls = h.isEnabled ? '' : 'opacity-60 grayscale-[35%]';
+        const dotColor = SECTOR_COLORS[h.sector] || '#64748b';
         return `
-          <div class="bg-white dark:bg-slate-900 rounded-3xl p-4 border border-slate-200/80 dark:border-slate-800 shadow-sm transition-opacity ${isEnabled ? '' : 'opacity-55'}">
-            <div class="flex items-center justify-between gap-2">
+          <div class="bg-white dark:bg-slate-900 rounded-2xl p-4 border border-slate-200/80 dark:border-slate-800 shadow-sm transition ${opacityCls}">
+            <div class="flex items-start justify-between gap-2">
               <div class="flex items-center gap-2.5 min-w-0">
-                <div class="w-10 h-10 rounded-2xl text-white font-bold text-xs flex items-center justify-center flex-shrink-0" style="background:${secColor}">
-                  ${h.ticker.slice(0, 4)}
-                </div>
+                <button onclick="toggleEnabled(${h.idx})" aria-label="เปิด/ปิดคำนวณ" class="w-6 h-6 rounded-lg flex items-center justify-center border transition flex-shrink-0 ${
+                  h.isEnabled ? 'bg-emerald-500 border-emerald-500 text-white' : 'bg-slate-100 dark:bg-slate-800 border-slate-300 dark:border-slate-600 text-transparent'
+                }">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" viewBox="0 0 20 20" fill="currentColor">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+                  </svg>
+                </button>
                 <div class="min-w-0">
-                  <div class="font-bold text-sm text-slate-900 dark:text-white flex items-center gap-1.5">
-                    ${h.ticker}
-                    ${!isEnabled ? '<span class="text-[10px] px-1.5 py-0.5 rounded-md bg-slate-200 dark:bg-slate-700 text-slate-600 dark:text-slate-300">ปิดไว้</span>' : ''}
+                  <div class="flex items-center gap-1.5">
+                    <span class="font-bold text-sm text-slate-900 dark:text-white">${h.ticker}</span>
+                    <span class="text-[10px] font-medium px-2 py-0.5 rounded-full text-white" style="background:${dotColor}">${h.sector}</span>
                   </div>
-                  <div class="text-[11px] text-slate-400 truncate">${h.name || h.sector}</div>
+                  <div class="text-[11px] text-slate-500 dark:text-slate-400 truncate">${h.name || '-'}</div>
                 </div>
               </div>
-              <button onclick="toggleStockEnabled(${h.idx})" aria-label="เปิดปิด ${h.ticker}" class="relative inline-flex h-7 w-12 items-center rounded-full transition-colors flex-shrink-0 ${isEnabled ? 'bg-emerald-500' : 'bg-slate-300 dark:bg-slate-700'}">
-                <span class="inline-block h-5 w-5 transform rounded-full bg-white shadow transition-transform ${isEnabled ? 'translate-x-6' : 'translate-x-1'}"></span>
-              </button>
+              <div class="text-right flex-shrink-0">
+                <div class="text-sm font-bold tabular-nums text-emerald-600 dark:text-emerald-400">฿${fmtInt(h.annualDiv)}/ปี</div>
+                <div class="text-[10px] font-semibold tabular-nums text-slate-500">Yield ${h.yieldPct.toFixed(2)}%</div>
+              </div>
             </div>
 
-            <div class="grid grid-cols-3 gap-2 mt-3.5 pt-3 border-t border-slate-100 dark:border-slate-800/80 text-xs">
+            <div class="grid grid-cols-3 gap-2 mt-3 pt-3 border-t border-slate-100 dark:border-slate-800 text-[11px]">
               <div>
-                <div class="text-[10px] text-slate-400">มูลค่ารวม</div>
-                <div class="font-bold tabular-nums text-slate-900 dark:text-white">${fmtTHB(h.marketValue)}</div>
-                <div class="text-[10px] tabular-nums ${h.pl >= 0 ? 'text-emerald-600 dark:text-emerald-400' : 'text-rose-600 dark:text-rose-400'}">${fmtPct(h.plPercent)}</div>
+                <div class="text-slate-400">จำนวน/ทุน</div>
+                <div class="font-semibold tabular-nums text-slate-700 dark:text-slate-200">${fmtInt(h.shares)} • ${h.avgCost.toFixed(2)}</div>
               </div>
               <div>
-                <div class="text-[10px] text-slate-400">Yield / DPS</div>
-                <div class="font-bold tabular-nums text-emerald-600 dark:text-emerald-400">${h.yield.toFixed(2)}%</div>
-                <div class="text-[10px] tabular-nums text-slate-400">฿${h.dps.toFixed(2)}/หุ้น</div>
+                <div class="text-slate-400">มูลค่า/P&L</div>
+                <div class="font-semibold tabular-nums ${plCls}">฿${fmtInt(h.marketValue)}</div>
               </div>
               <div class="text-right">
-                <div class="text-[10px] text-slate-400">ปันผล/ปี</div>
-                <div class="font-bold tabular-nums text-emerald-600 dark:text-emerald-400">${fmtTHB(h.annualDiv)}</div>
-                <div class="text-[10px] text-slate-400">XD ${formatThaiDate(h.nextXD)}</div>
+                <div class="text-slate-400">XD ถัดไป</div>
+                <div class="font-semibold text-rose-500">${formatThaiDate(h.nextXD)}</div>
               </div>
             </div>
 
-            <div class="flex items-center justify-between mt-3 pt-2.5 border-t border-slate-100 dark:border-slate-800/60">
-              <span class="text-[11px] text-slate-400 tabular-nums">${fmtInt(h.shares)} หุ้น • ทุน ${h.avgCost.toFixed(2)} • ล่าสุด ${h.price.toFixed(2)}</span>
-              <div class="flex items-center gap-1">
-                <button onclick="openEditModal(${h.idx})" class="text-[11px] font-semibold px-2.5 py-1 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">แก้ไข</button>
-                <button onclick="deleteStock(${h.idx})" class="text-[11px] font-semibold px-2.5 py-1 rounded-xl bg-rose-50 dark:bg-rose-500/15 text-rose-600 dark:text-rose-400">ลบ</button>
-              </div>
+            <div class="flex justify-end gap-2 mt-3">
+              <button onclick="openEditModal(${h.idx})" class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 text-[11px] font-semibold active:scale-95 transition">แก้ไข</button>
+              <button onclick="askDelete(${h.idx})" class="px-3 py-1.5 rounded-xl bg-rose-50 dark:bg-rose-500/15 text-rose-600 dark:text-rose-400 text-[11px] font-semibold active:scale-95 transition">ลบ</button>
             </div>
           </div>
         `;
       }).join('');
     }
 
-    window.toggleStockEnabled = (idx) => {
-      const h = holdings[idx];
-      if (!h) return;
-      h.enabled = h.enabled === false ? true : false;
-      saveHoldings();
-      renderAll();
-      showToast(h.enabled ? `เปิดคำนวณ ${h.ticker}` : `ปิดไม่นำ ${h.ticker} ไปคำนวณ`, h.enabled ? 'success' : 'info');
-    };
+    function renderCalendar() {
+      const m = computeMetrics();
+      const items = m.enriched
+        .filter(h => h.isEnabled && h.nextXD)
+        .sort((a, b) => new Date(a.nextXD) - new Date(b.nextXD));
 
-    window.setAllEnabled = (state) => {
-      holdings.forEach(h => h.enabled = state);
-      saveHoldings();
-      renderAll();
-      showToast(state ? 'เปิดคำนวณทั้งหมดแล้ว' : 'ปิดคำนวณทั้งหมดแล้ว', state ? 'success' : 'info');
-    };
+      const container = document.getElementById('calendarTimeline');
+      if (items.length === 0) {
+        container.innerHTML = `<div class="py-12 text-center text-sm text-slate-400 bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800">ไม่มีรายการขึ้น XD ที่เปิดคำนวณอยู่</div>`;
+        return;
+      }
 
-    document.getElementById('searchInput').addEventListener('input', renderAll);
-
-    function renderCharts(metrics) {
-      const m = metrics || computeMetrics();
-      const isDark = document.documentElement.classList.contains('dark');
-      const textColor = isDark ? '#94a3b8' : '#64748b';
-      const gridColor = isDark ? 'rgba(51,65,85,0.4)' : 'rgba(226,232,240,0.8)';
-
-      const ctxBar = document.getElementById('monthlyDivChart').getContext('2d');
-      if (monthlyChartInstance) monthlyChartInstance.destroy();
-      monthlyChartInstance = new Chart(ctxBar, {
-        type: 'bar',
-        data: { labels: THAI_MONTHS, datasets: [{ data: m.monthlyTotals.map(v => Math.round(v)), backgroundColor: '#10b981', borderRadius: 5 }] },
-        options: {
-          responsive: true, maintainAspectRatio: false,
-          plugins: { legend: { display: false } },
-          scales: {
-            x: { ticks: { color: textColor, font: { size: 10 } }, grid: { display: false } },
-            y: { ticks: { color: textColor, font: { size: 10 }, callback: v => v >= 1000 ? (v/1000)+'k' : v }, grid: { color: gridColor } }
-          }
-        }
-      });
-
-      const ctxSec = document.getElementById('sectorChart').getContext('2d');
-      if (sectorChartInstance) sectorChartInstance.destroy();
-      const labels = Object.keys(m.sectorMap);
-      sectorChartInstance = new Chart(ctxSec, {
-        type: 'doughnut',
-        data: { labels, datasets: [{ data: Object.values(m.sectorMap), backgroundColor: labels.map(l => SECTOR_COLORS[l] || '#64748b'), borderWidth: 2, borderColor: isDark ? '#0f172a' : '#fff' }] },
-        options: {
-          responsive: true, maintainAspectRatio: false, cutout: '65%',
-          plugins: { legend: { position: 'bottom', labels: { color: textColor, boxWidth: 10, padding: 10, font: { size: 11, family: 'Prompt' } } } }
-        }
-      });
-    }
-
-    function renderCalendar(list) {
-      const data = list || computeMetrics().activeEnriched;
-      const byMonth = Array.from({ length: 12 }, () => []);
-      data.forEach(h => {
-        if (!h.nextXD) return;
+      container.innerHTML = items.map(h => {
         const d = new Date(h.nextXD);
-        if (!isNaN(d.getTime())) byMonth[d.getMonth()].push({ ticker: h.ticker, date: formatThaiDate(h.nextXD), amount: h.annualDiv / (Number(h.freq) || 1) });
-      });
-
-      document.getElementById('calendarTimeline').innerHTML = THAI_MONTHS.map((mName, idx) => {
-        const items = byMonth[idx];
-        if (!items.length) return '';
-        const sum = items.reduce((s, i) => s + i.amount, 0);
+        const day = isNaN(d.getTime()) ? '-' : d.getDate();
+        const mon = isNaN(d.getTime()) ? '-' : THAI_MONTHS[d.getMonth()];
+        const estPay = h.annualDiv / Math.max(1, parseInt(h.freq) || 1);
         return `
-          <div class="bg-white dark:bg-slate-900 rounded-3xl p-4 border border-emerald-200/70 dark:border-emerald-500/25 shadow-sm">
-            <div class="flex items-center justify-between mb-2.5">
-              <span class="font-bold text-sm text-slate-900 dark:text-white">${mName}</span>
-              <span class="text-xs font-bold tabular-nums text-emerald-600 dark:text-emerald-400">${fmtTHB(sum)}</span>
+          <div class="flex items-center gap-3.5 bg-white dark:bg-slate-900 p-3.5 rounded-2xl border border-slate-200/80 dark:border-slate-800 shadow-sm">
+            <div class="w-12 h-12 rounded-2xl bg-rose-50 dark:bg-rose-500/15 text-rose-600 dark:text-rose-400 flex flex-col items-center justify-center flex-shrink-0">
+              <span class="text-base font-bold leading-none tabular-nums">${day}</span>
+              <span class="text-[10px] font-semibold mt-0.5">${mon}</span>
             </div>
-            <div class="space-y-2">
-              ${items.map(i => `
-                <div class="flex items-center justify-between text-xs bg-slate-50 dark:bg-slate-800/70 px-3 py-2 rounded-xl">
-                  <div><strong class="text-slate-800 dark:text-slate-100">${i.ticker}</strong> <span class="text-slate-400">(${i.date})</span></div>
-                  <span class="font-semibold tabular-nums text-emerald-600 dark:text-emerald-400">+${fmtTHB(i.amount)}</span>
-                </div>
-              `).join('')}
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center gap-1.5">
+                <span class="text-sm font-bold text-slate-900 dark:text-white">${h.ticker}</span>
+                <span class="text-[10px] px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">${h.freq} ครั้ง/ปี</span>
+              </div>
+              <div class="text-[11px] text-slate-500 dark:text-slate-400 truncate">${h.name || '-'}</div>
+            </div>
+            <div class="text-right flex-shrink-0">
+              <div class="text-sm font-bold text-emerald-600 dark:text-emerald-400 tabular-nums">~฿${fmtInt(estPay)}</div>
+              <div class="text-[10px] text-slate-400">คาดรับรอบนี้</div>
             </div>
           </div>
         `;
-      }).join('') || `<div class="text-center py-10 text-sm text-slate-400">ยังไม่มีรายการขึ้น XD</div>`;
+      }).join('');
     }
 
     function runCalculator() {
-      const initial = Number(document.getElementById('calcInitial').value) || 0;
-      const monthly = Number(document.getElementById('calcMonthly').value) || 0;
-      const yieldPct = (Number(document.getElementById('calcYield').value) || 0) / 100;
-      const growthPct = (Number(document.getElementById('calcGrowth').value) || 0) / 100;
-      const years = Number(document.getElementById('calcYears').value) || 10;
+      const initial = Math.max(0, parseFloat(document.getElementById('calcInitial').value) || 0);
+      const monthly = Math.max(0, parseFloat(document.getElementById('calcMonthly').value) || 0);
+      const yPct = Math.max(0, parseFloat(document.getElementById('calcYield').value) || 0) / 100;
+      const gPct = parseFloat(document.getElementById('calcGrowth').value || 0) / 100;
+      const years = parseInt(document.getElementById('calcYears').value) || 10;
       const drip = document.getElementById('calcDrip').checked;
+
       document.getElementById('calcYearsLabel').textContent = `${years} ปี`;
 
-      let bal = initial, yld = yieldPct, div = 0;
-      const labels = [], pData = [], dData = [];
-      for (let y = 1; y <= years; y++) {
-        bal += monthly * 12;
-        div = bal * yld;
-        if (drip) bal += div;
-        yld *= (1 + growthPct);
-        labels.push(`ปี ${y}`); pData.push(Math.round(bal)); dData.push(Math.round(div));
-      }
-      document.getElementById('calcResPortfolio').textContent = fmtTHB(bal);
-      document.getElementById('calcResMonthlyDiv').textContent = fmtTHB(div / 12);
+      let bal = initial;
+      const labels = ['ปี 0'];
+      const balances = [bal];
+      const contributions = [initial];
+      let contribTotal = initial;
 
+      for (let y = 1; y <= years; y++) {
+        bal = bal * (1 + gPct) + monthly * 12;
+        contribTotal += monthly * 12;
+        if (drip) bal += bal * yPct;
+        labels.push(`ปี ${y}`);
+        balances.push(Math.round(bal));
+        contributions.push(Math.round(contribTotal));
+      }
+
+      const finalMonthlyDiv = (bal * yPct) / 12;
+      document.getElementById('calcResPortfolio').textContent = '฿' + fmtInt(bal);
+      document.getElementById('calcResMonthlyDiv').textContent = '฿' + fmtInt(finalMonthlyDiv);
+
+      const ctx = document.getElementById('calcChart');
+      if (!ctx) return;
       const isDark = document.documentElement.classList.contains('dark');
-      const ctx = document.getElementById('calcChart').getContext('2d');
+      const textColor = isDark ? '#94a3b8' : '#64748b';
+      const gridColor = isDark ? 'rgba(148, 163, 184, 0.1)' : 'rgba(148, 163, 184, 0.2)';
+
       if (calcChartInstance) calcChartInstance.destroy();
       calcChartInstance = new Chart(ctx, {
         type: 'line',
         data: {
           labels,
           datasets: [
-            { label: 'พอร์ต', data: pData, borderColor: '#4f46e5', backgroundColor: 'rgba(79,70,229,0.12)', fill: true, tension: 0.35, borderWidth: 2 },
-            { label: 'ปันผล/ปี', data: dData, borderColor: '#10b981', backgroundColor: 'rgba(16,185,129,0.12)', fill: true, tension: 0.35, borderWidth: 2 }
+            { label: 'มูลค่าพอร์ต', data: balances, borderColor: '#4f46e5', backgroundColor: 'rgba(79, 70, 229, 0.12)', fill: true, tension: 0.35, pointRadius: 0 },
+            { label: 'เงินต้นสะสม', data: contributions, borderColor: '#94a3b8', borderDash: [5, 5], fill: false, tension: 0.1, pointRadius: 0 }
           ]
         },
         options: {
-          responsive: true, maintainAspectRatio: false,
-          plugins: { legend: { labels: { color: isDark ? '#cbd5e1' : '#475569', font: { size: 11 } } } },
+          responsive: true,
+          maintainAspectRatio: false,
+          interaction: { mode: 'index', intersect: false },
+          plugins: {
+            legend: { labels: { color: textColor, font: { size: 11, family: 'Prompt' }, boxWidth: 10 } },
+            tooltip: { callbacks: { label: (c) => ` ${c.dataset.label}: ฿${fmtInt(c.raw)}` } }
+          },
           scales: {
-            x: { ticks: { color: '#94a3b8', font: { size: 9 } }, grid: { display: false } },
-            y: { ticks: { color: '#94a3b8', font: { size: 9 }, callback: v => v >= 1e6 ? (v/1e6).toFixed(1)+'M' : (v/1e3)+'k' }, grid: { color: isDark ? 'rgba(51,65,85,0.4)' : 'rgba(226,232,240,0.8)' } }
+            x: { grid: { display: false }, ticks: { color: textColor, font: { size: 10, family: 'Prompt' }, maxTicksLimit: 7 } },
+            y: { grid: { color: gridColor }, ticks: { color: textColor, font: { size: 10, family: 'Inter' }, callback: v => v >= 1e6 ? (v/1e6).toFixed(1)+'M' : (v/1e3).toFixed(0)+'k' } }
           }
         }
       });
     }
-    ['calcInitial', 'calcMonthly', 'calcYield', 'calcGrowth', 'calcYears', 'calcDrip'].forEach(id => document.getElementById(id).addEventListener('input', runCalculator));
 
-    // Bottom Sheet Modal CRUD
-    const modal = document.getElementById('stockModal');
-    const form = document.getElementById('stockForm');
-    const openModal = () => { modal.classList.remove('hidden'); modal.classList.add('flex'); };
-    const closeModal = () => { modal.classList.add('hidden'); modal.classList.remove('flex'); form.reset(); document.getElementById('editIndex').value = '-1'; };
+    // Modal Add/Edit
+    const stockModal = document.getElementById('stockModal');
+    const stockForm = document.getElementById('stockForm');
 
-    document.getElementById('openAddModalBtn').addEventListener('click', () => { document.getElementById('modalTitle').textContent = 'เพิ่มหุ้นปันผลใหม่'; openModal(); });
-    document.getElementById('closeModalBtn').addEventListener('click', closeModal);
-    modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+    function openAddModal() {
+      document.getElementById('modalTitle').textContent = 'เพิ่มหุ้นปันผลใหม่';
+      document.getElementById('editIndex').value = '-1';
+      stockForm.reset();
+      document.getElementById('fFreq').value = '2';
+      stockModal.classList.remove('hidden');
+      stockModal.classList.add('flex');
+    }
 
-    window.openEditModal = (idx) => {
-      const h = holdings[idx]; if (!h) return;
-      document.getElementById('modalTitle').textContent = `แก้ไข ${h.ticker}`;
+    window.openEditModal = function(idx) {
+      const h = holdings[idx];
+      if (!h) return;
+      document.getElementById('modalTitle').textContent = `แก้ไขหุ้น ${h.ticker}`;
       document.getElementById('editIndex').value = idx;
       document.getElementById('fTicker').value = h.ticker;
-      document.getElementById('fName').value = h.name || '';
       document.getElementById('fSector').value = h.sector;
+      document.getElementById('fName').value = h.name || '';
       document.getElementById('fShares').value = h.shares;
       document.getElementById('fAvgCost').value = h.avgCost;
       document.getElementById('fPrice').value = h.price;
       document.getElementById('fDps').value = h.dps;
-      document.getElementById('fFreq').value = h.freq;
+      document.getElementById('fFreq').value = h.freq || 2;
       document.getElementById('fXdDate').value = h.nextXD || '';
-      openModal();
+      stockModal.classList.remove('hidden');
+      stockModal.classList.add('flex');
     };
 
-    window.deleteStock = (idx) => {
-      const t = holdings[idx]?.ticker || 'หุ้น';
-      holdings.splice(idx, 1);
-      saveHoldings(); renderAll();
-      showToast(`ลบ ${t} แล้ว`, 'danger');
-    };
+    function closeStockModal() {
+      stockModal.classList.add('hidden');
+      stockModal.classList.remove('flex');
+    }
 
-    form.addEventListener('submit', (e) => {
+    document.getElementById('openAddModalBtn').addEventListener('click', openAddModal);
+    document.getElementById('closeModalBtn').addEventListener('click', closeStockModal);
+    stockModal.addEventListener('click', (e) => { if (e.target === stockModal) closeStockModal(); });
+
+    stockForm.addEventListener('submit', (e) => {
       e.preventDefault();
-      const idx = Number(document.getElementById('editIndex').value);
+      const idx = parseInt(document.getElementById('editIndex').value);
       const item = {
         ticker: document.getElementById('fTicker').value.trim().toUpperCase(),
-        name: document.getElementById('fName').value.trim(),
         sector: document.getElementById('fSector').value,
-        shares: Number(document.getElementById('fShares').value),
-        avgCost: Number(document.getElementById('fAvgCost').value),
-        price: Number(document.getElementById('fPrice').value),
-        dps: Number(document.getElementById('fDps').value),
-        freq: Number(document.getElementById('fFreq').value),
+        name: document.getElementById('fName').value.trim(),
+        shares: parseFloat(document.getElementById('fShares').value) || 0,
+        avgCost: parseFloat(document.getElementById('fAvgCost').value) || 0,
+        price: parseFloat(document.getElementById('fPrice').value) || 0,
+        dps: parseFloat(document.getElementById('fDps').value) || 0,
+        freq: parseInt(document.getElementById('fFreq').value) || 2,
         nextXD: document.getElementById('fXdDate').value,
-        enabled: idx >= 0 ? (holdings[idx].enabled !== false) : true
+        enabled: idx >= 0 ? holdings[idx].enabled : true
       };
-      if (idx >= 0) { holdings[idx] = item; showToast(`อัปเดต ${item.ticker} แล้ว`); }
-      else { holdings.push(item); showToast(`เพิ่ม ${item.ticker} แล้ว`); }
-      saveHoldings(); closeModal(); renderAll();
+
+      if (idx >= 0) {
+        holdings[idx] = item;
+        showToast(`อัปเดต ${item.ticker} เรียบร้อยแล้ว`);
+      } else {
+        holdings.unshift(item);
+        showToast(`เพิ่ม ${item.ticker} เรียบร้อยแล้ว`);
+      }
+      saveHoldings();
+      closeStockModal();
+      refreshAll();
     });
 
-    renderAll();
-    const mInit = computeMetrics();
-    if (mInit.totalValue > 0) document.getElementById('calcInitial').value = Math.round(mInit.totalValue);
-    if (mInit.avgYield > 0) document.getElementById('calcYield').value = Number(mInit.avgYield.toFixed(1));
+    // Delete Modal
+    const deleteModal = document.getElementById('deleteModal');
+    window.askDelete = function(idx) {
+      pendingDeleteIndex = idx;
+      document.getElementById('deleteModalMsg').textContent = `ต้องการลบหุ้น ${holdings[idx].ticker} ออกจากพอร์ตใช่หรือไม่?`;
+      deleteModal.classList.remove('hidden');
+      deleteModal.classList.add('flex');
+    };
+    document.getElementById('cancelDeleteBtn').addEventListener('click', () => {
+      deleteModal.classList.add('hidden');
+      deleteModal.classList.remove('flex');
+    });
+    document.getElementById('confirmDeleteBtn').addEventListener('click', () => {
+      if (pendingDeleteIndex >= 0) {
+        const ticker = holdings[pendingDeleteIndex].ticker;
+        holdings.splice(pendingDeleteIndex, 1);
+        saveHoldings();
+        refreshAll();
+        showToast(`ลบ ${ticker} ออกจากพอร์ตแล้ว`, 'danger');
+      }
+      deleteModal.classList.add('hidden');
+      deleteModal.classList.remove('flex');
+    });
 
-    // ==========================================
-    // PWA Setup (Single-File Manifest + Service Worker + Install Prompt)
-    // ==========================================
-    (function initPWA() {
-      const iconSvg = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2310b981'/%3E%3Cstop offset='100%25' stop-color='%230d9488'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='112' fill='url(%23g)'/%3E%3Cpath d='M256 112v288M324 176h-92a48 48 0 0 0 0 96h64a48 48 0 0 1 0 96h-104' fill='none' stroke='%23ffffff' stroke-width='36' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E";
+    // Event Listeners for Search & Calculator
+    document.getElementById('searchInput').addEventListener('input', renderHoldings);
+    ['calcInitial', 'calcMonthly', 'calcYield', 'calcGrowth', 'calcYears', 'calcDrip'].forEach(id => {
+      document.getElementById(id).addEventListener('input', runCalculator);
+    });
+
+    // Inline PWA Manifest
+    (function setupPWA() {
+      const iconSvg = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23064e3b'/%3E%3Cstop offset='60%25' stop-color='%23022c22'/%3E%3Cstop offset='100%25' stop-color='%23051e18'/%3E%3C/linearGradient%3E%3ClinearGradient id='gold' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23fef08a'/%3E%3Cstop offset='50%25' stop-color='%23eab308'/%3E%3Cstop offset='100%25' stop-color='%23a16207'/%3E%3C/linearGradient%3E%3ClinearGradient id='emerald' x1='0' y1='1' x2='1' y2='0'%3E%3Cstop offset='0%25' stop-color='%23059669'/%3E%3Cstop offset='100%25' stop-color='%2334d399'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='120' fill='url(%23bg)' stroke='%2310b981' stroke-width='16'/%3E%3Cpath d='M96 384 L184 296 L248 344 L368 208' fill='none' stroke='url(%23emerald)' stroke-width='26' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M328 200 L388 188 L376 248 Z' fill='%2334d399'/%3E%3Ctext x='256' y='215' text-anchor='middle' font-family='Arial, sans-serif' font-weight='900' font-size='170' fill='url(%23gold)'%3E%E0%B8%BF%3C/text%3E%3Ccircle cx='144' cy='216' r='22' fill='url(%23gold)'/%3E%3Ccircle cx='356' cy='348' r='26' fill='url(%23gold)'/%3E%3Cpath d='M404 120 l6 14 14 6-14 6-6 14-6-14-14-6 14-6z' fill='%23fef08a'/%3E%3Cpath d='M120 308 l4 10 10 4-10 4-4 10-4-10-10-4 10-4z' fill='%23fef08a'/%3E%3C/svg%3E";
       const manifest = {
-        name: 'Dividend Monitor Pro (S21 Ultra)',
+        name: 'Dividend Monitor S21 Ultra',
         short_name: 'Dividend S21U',
-        description: 'ระบบติดตามและวิเคราะห์หุ้นปันผลสำหรับมือถือ',
         start_url: '.',
         display: 'standalone',
-        orientation: 'portrait',
-        background_color: '#0f172a',
-        theme_color: '#0f172a',
-        icons: [
-          { src: iconSvg, sizes: '192x192', type: 'image/svg+xml', purpose: 'any maskable' },
-          { src: iconSvg, sizes: '512x512', type: 'image/svg+xml', purpose: 'any maskable' }
-        ]
+        background_color: '#022c22',
+        theme_color: '#064e3b',
+        icons: [{ src: iconSvg, sizes: '512x512', type: 'image/svg+xml' }]
       };
-      const manifestBlob = new Blob([JSON.stringify(manifest)], { type: 'application/json' });
-      const manifestUrl = URL.createObjectURL(manifestBlob);
-      const manifestLink = document.getElementById('pwaManifest');
-      if (manifestLink) manifestLink.setAttribute('href', manifestUrl);
-
-      // Register minimal inline Service Worker when served over HTTPS/localhost
-      if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
-        const swCode = `
-          const CACHE_NAME = 'dividend-s21u-v1';
-          self.addEventListener('install', (e) => {
-            self.skipWaiting();
-          });
-          self.addEventListener('activate', (e) => {
-            e.waitUntil(clients.claim());
-          });
-          self.addEventListener('fetch', (e) => {
-            e.respondWith(
-              fetch(e.request).catch(() => caches.match(e.request))
-            );
-          });
-        `;
-        const swBlob = new Blob([swCode], { type: 'application/javascript' });
-        const swUrl = URL.createObjectURL(swBlob);
-        navigator.serviceWorker.register(swUrl).catch(() => {});
-      }
-
-      // Handle Chrome / Samsung Internet Install Prompt
-      let deferredPrompt = null;
-      const banner = document.getElementById('pwaInstallBanner');
-      const installBtn = document.getElementById('pwaInstallBtn');
+      const blob = new Blob([JSON.stringify(manifest)], { type: 'application/json' });
+      document.getElementById('pwaManifest').href = URL.createObjectURL(blob);
 
       window.addEventListener('beforeinstallprompt', (e) => {
         e.preventDefault();
         deferredPrompt = e;
-        if (banner) banner.classList.remove('hidden');
+        document.getElementById('pwaInstallBanner').classList.remove('hidden');
       });
 
-      if (installBtn) {
-        installBtn.addEventListener('click', async () => {
-          if (!deferredPrompt) return;
-          deferredPrompt.prompt();
-          const choice = await deferredPrompt.userChoice;
-          if (choice.outcome === 'accepted') {
-            showToast('ติดตั้งแอป Dividend S21U เรียบร้อยแล้ว!', 'success');
-          }
-          deferredPrompt = null;
-          if (banner) banner.classList.add('hidden');
-        });
-      }
-
-      window.addEventListener('appinstalled', () => {
-        if (banner) banner.classList.add('hidden');
+      document.getElementById('pwaInstallBtn').addEventListener('click', async () => {
+        if (!deferredPrompt) return;
+        deferredPrompt.prompt();
+        await deferredPrompt.userChoice;
+        deferredPrompt = null;
+        document.getElementById('pwaInstallBanner').classList.add('hidden');
       });
     })();
+
+    function refreshAll() {
+      const m = computeMetrics();
+      renderDashboard(m);
+      renderSectorFilters();
+      renderHoldings();
+      renderCharts();
+      renderCalendar();
+      runCalculator();
+    }
+
+    // Init
+    refreshAll();
   </script>
 </body>
 </html>
